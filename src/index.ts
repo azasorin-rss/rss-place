@@ -13,7 +13,7 @@ import { PixelWriter } from './write';
 // stfu kafka
 process.env.KAFKAJS_NO_PARTITIONER_WARNING = '1';
 
-const argv = yargs(hideBin(process.argv))
+export const argv = yargs(hideBin(process.argv))
   .option('username', {
     alias: 'u',
     type: 'string',
@@ -34,7 +34,7 @@ const argv = yargs(hideBin(process.argv))
   .help()
   .parseSync() as { username: string; logfile?: string; reset: boolean };
 
-const logger = createLogger({
+export const logger = createLogger({
   logFile: argv.logfile,
   console: false, // Don't log to console since we're doing live drawing
 });

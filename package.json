@@ -9,7 +9,8 @@
     "read": "tsx src/read.ts",
     "write": "tsx src/write.ts",
     "lint": "pnpm biome check",
-    "lint:fix": "pnpm biome check --fix"
+    "lint:fix": "pnpm biome check --fix",
+    "spread": "tsx src/agent/void.ts"
   },
   "keywords": [],
   "author": "",
@@ -17,6 +18,7 @@
   "description": "",
   "dependencies": {
     "ansi-escapes": "^7.0.0",
+    "culori": "^4.0.2",
     "dotenv": "^17.2.1",
     "kafkajs": "^2.2.4",
     "kafkajs-lz4": "2.0.0-beta.0",
@@ -25,9 +27,11 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.1.2",
+    "@types/culori": "^4.0.0",
     "@types/node": "^24.3.0",
     "@types/yargs": "^17.0.33",
     "tsx": "^4.20.5",
     "typescript": "^5.9.2"
-  }
+  },
+  "packageManager": "pnpm@9.15.1+sha512.1acb565e6193efbebda772702950469150cf12bcc764262e7587e71d19dc98a423dff9536e57ea44c49bdf790ff694e83c27be5faa23d67e0c033b583be4bfcf"
 }
