@@ -1,0 +1,1 @@
+- We are primarily working on void.ts and the agent/ folder. The rest of the project is not owned by me. The only thing we can do outside of this folder is non-breaking changes, but preferably limited to exporting existing functionality.
